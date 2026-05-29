@@ -1,0 +1,13 @@
+# Sistema operativo y editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Dependencias y builds
+node_modules/
+dist/
+build/
+
+# Variables locales
+.env
+.env.local

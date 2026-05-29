@@ -1,0 +1,267 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Roboto Mono', monospace;
+}
+
+main {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle {
+    border-radius: 50%;
+    width: 300px; /* Más grande */
+    height: 300px; /* Más grande */
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.circle::before {
+    content: '';
+    border-radius: 50%;
+    z-index: -1;
+    position: absolute;
+    width: 340px;
+    height: 340px;
+    left: -20px;
+    top: -20px;
+    background-color: #1d1d1d;
+}
+
+.stopwatch {
+    font-size: 2.5rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.seconds-sphere {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #fff;
+    position: absolute;
+    left: calc(50% - 10px);
+    top: calc(50% - 10px);
+    /* Posición inicial - empieza arriba */
+    transform: rotate(-90deg) translateX(150px) rotate(90deg);
+    animation: rotate 60s linear infinite;
+    animation-play-state: paused;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+/* Animación - gira alrededor del círculo */
+@keyframes rotate {
+    from { 
+        transform: rotate(-90deg) translateX(150px) rotate(90deg);
+    }
+    to { 
+        transform: rotate(270deg) translateX(150px) rotate(-270deg);
+    }
+}
+
+.buttons {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+#play-pause {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#play-pause:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: scale(1.05);
+}
+
+#play-pause::before {
+    content: '';
+    position: absolute;
+    transition: all 0.3s ease;
+}
+
+/* Estado PAUSE (triángulo de play) */
+#play-pause.pause::before {
+    width: 0;
+    height: 0;
+    border-left: 18px solid white;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+    margin-left: 4px;
+}
+
+/* Estado RUNNING (dos barras de pause) */
+#play-pause.running::before {
+    width: 18px;
+    height: 24px;
+    background: 
+        linear-gradient(to right, 
+            white 5px, 
+            transparent 5px, 
+            transparent 8px, 
+            white 8px, 
+            white 13px, 
+            transparent 13px);
+    background-size: 18px 24px;
+}
+
+#play-pause.running {
+    border-color: #4CAF50;
+    box-shadow: 0 0 15px rgba(76, 175, 80, 0.4);
+}
+
+#play-pause.running::before {
+    background: 
+        linear-gradient(to right, 
+            #4CAF50 5px, 
+            transparent 5px, 
+            transparent 8px, 
+            #4CAF50 8px, 
+            #4CAF50 13px, 
+            transparent 13px);
+}
+
+.stop {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.stop:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: scale(1.05);
+}
+
+.stop::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    border-radius: 3px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .circle {
+        width: 250px;
+        height: 250px;
+    }
+    
+    .circle::before {
+        width: 290px;
+        height: 290px;
+    }
+    
+    .stopwatch {
+        font-size: 2rem;
+    }
+    
+    .seconds-sphere {
+        transform: rotate(-90deg) translateX(125px) rotate(90deg);
+    }
+    
+    @keyframes rotate {
+        from { 
+            transform: rotate(-90deg) translateX(125px) rotate(90deg);
+        }
+        to { 
+            transform: rotate(270deg) translateX(125px) rotate(-270deg);
+        }
+    }
+    
+    .buttons {
+        gap: 20px;
+    }
+    
+    #play-pause, .stop {
+        width: 50px;
+        height: 50px;
+    }
+    
+    #play-pause.pause::before {
+        border-left: 15px solid white;
+        border-top: 10px solid transparent;
+        border-bottom: 10px solid transparent;
+    }
+    
+    #play-pause.running::before {
+        width: 15px;
+        height: 20px;
+        background-size: 15px 20px;
+    }
+    
+    .stop::before {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .circle {
+        width: 200px;
+        height: 200px;
+    }
+    
+    .circle::before {
+        width: 240px;
+        height: 240px;
+    }
+    
+    .stopwatch {
+        font-size: 1.7rem;
+        margin-bottom: 20px;
+    }
+    
+    .seconds-sphere {
+        transform: rotate(-90deg) translateX(100px) rotate(90deg);
+    }
+    
+    @keyframes rotate {
+        from { 
+            transform: rotate(-90deg) translateX(100px) rotate(90deg);
+        }
+        to { 
+            transform: rotate(270deg) translateX(100px) rotate(-270deg);
+        }
+    }
+}

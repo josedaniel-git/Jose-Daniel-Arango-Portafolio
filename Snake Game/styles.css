@@ -1,0 +1,64 @@
+* {
+    font-family: monospace;
+}
+
+#board, .boardinfo {
+    max-width: 500px;
+    
+}
+
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: repeat(10, 1fr); 
+}
+
+
+#start, .boardinfo {
+    font-size: 25px;
+}
+
+#gameover {
+    display: none;
+}
+
+.boardinfo {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+#start {
+    background-color: #f35a69;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+#scoreboard {
+    display: inline-flex;
+}
+
+
+
+.square {
+   
+    aspect-ratio: 1; 
+    border: 1px solid #2d455d; 
+}
+
+.emptysquare {
+    background-color: #456990;
+}
+
+
+.snakesquare {
+    background-color: #ccf47f;
+}
+
+.foodsquare {
+    background-color: #f35a69;
+}
+
+
