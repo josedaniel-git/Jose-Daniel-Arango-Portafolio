@@ -1,87 +1,97 @@
-# Jose Daniel Arango Portafolio
+# Jose Daniel Arango | Portfolio
 
-Portafolio academico y practico de Jose Daniel Arango, estudiante de Tecnologia en Desarrollo de Sistemas de Informacion y de Software en la Universidad Santiago de Cali.
+**Estudiante de Tecnologia en Desarrollo de Sistemas de Informacion y de Software | Web Developer | Cybersecurity Analyst.**
 
-Este espacio reune proyectos de desarrollo de software, desarrollo web y aplicaciones construidas durante mi formacion. El objetivo es mostrar mi progreso, mi capacidad para construir soluciones funcionales y mi interes por seguir creciendo profesionalmente en tecnologia.
+Soy estudiante de Tecnologia en Desarrollo de Sistemas de Informacion y de Software en la Universidad Santiago de Cali. Mi perfil combina desarrollo web, desarrollo de software, pruebas funcionales y un enfoque profesional hacia la ciberseguridad.
 
-## Sobre mi
+Este repositorio une mis proyectos de software, practicas de frontend, experiencia en trabajo colaborativo y referencias a mi portafolio de ciberseguridad. Mi objetivo es mostrar una ruta clara: construir software funcional, probarlo con criterio y fortalecerlo con buenas practicas de seguridad.
 
-Soy estudiante de Tecnologia en Desarrollo de Sistemas de Informacion y de Software, con interes en desarrollo web, desarrollo de software y ciberseguridad. Me gusta trabajar en proyectos que resuelvan necesidades reales, documentar lo aprendido y mejorar la calidad de mis entregables.
+## Perfil profesional
 
-Actualmente estoy fortaleciendo mis habilidades en logica de programacion, desarrollo frontend, backend, bases de datos, control de versiones y buenas practicas para construir aplicaciones mas organizadas y mantenibles.
+Me interesa trabajar en proyectos donde pueda aportar desde el desarrollo, la documentacion, las pruebas y la mejora continua. Actualmente estoy orientando mi crecimiento hacia seguridad en aplicaciones web, analisis de vulnerabilidades, respuesta a incidentes, fundamentos cloud y desarrollo seguro.
 
-## Areas de interes
+Busco oportunidades de practica, aprendizaje o trabajo junior en areas como:
 
-- Desarrollo web frontend.
-- Desarrollo backend y APIs.
-- Sistemas de informacion.
-- Aplicaciones academicas con enfoque practico.
-- Bases de datos.
-- Ciberseguridad aplicada al desarrollo de software.
-- Automatizacion y logica de programacion.
-
-## Tecnologias y herramientas
-
-- HTML, CSS y JavaScript.
-- Git y GitHub.
-- Desarrollo frontend.
-- Desarrollo backend.
-- Bases de datos relacionales.
-- Documentacion tecnica.
-- Trabajo colaborativo en proyectos universitarios.
+- Desarrollo web frontend o full stack junior.
+- QA testing o pruebas funcionales.
+- Soporte tecnico con enfoque en seguridad.
+- Ciberseguridad junior, SOC trainee o analisis de seguridad.
+- Desarrollo de software con buenas practicas de seguridad.
 
 ## Proyectos destacados
 
-### Sistema POS - Punto de Venta
+### POS System - Punto de Venta
 
-Proyecto universitario desarrollado para la materia de Desarrollo Web en la Universidad Santiago de Cali. El sistema corresponde a un punto de venta orientado a la gestion de productos, ventas y procesos basicos de operacion comercial.
+Proyecto universitario desarrollado en equipo junto a Cristian Marin y Jorge Guzman. El sistema esta separado en frontend y backend, y se orienta a la gestion de productos, ventas y procesos comerciales basicos.
 
-El proyecto fue desarrollado en equipo junto a Jorge Guzman y Cristian Marin. Mi rol principal fue construir la parte de ventas, enfocandome en la funcionalidad necesaria para registrar y gestionar operaciones de venta dentro del sistema.
+Mi aporte principal fue el modulo de ventas, incluyendo flujo de venta e integracion con Wompi para pagos.
 
-- Estado: terminado.
-- Tipo de proyecto: aplicacion web academica.
-- Rol personal: desarrollo de la parte de ventas.
-- Equipo: Jose Daniel Arango, Jorge Guzman y Cristian Marin.
-- Frontend: [pos-frontend](https://github.com/exilio1/pos-frontend).
-- Backend: [pos-backend](https://github.com/exilio1/pos-backend).
-
-**Aprendizaje principal:** trabajar en una aplicacion separada por frontend y backend, coordinar tareas con un equipo y desarrollar una funcionalidad importante dentro de un sistema mas grande.
+- Rol: desarrollador del modulo de ventas.
+- Equipo: Jose Daniel Arango, Cristian Marin y Jorge Guzman.
+- Tecnologias: frontend, backend, API REST, Git/GitHub e integracion de pagos.
+- Frontend: [exilio1/pos-frontend](https://github.com/exilio1/pos-frontend).
+- Backend: [exilio1/pos-backend](https://github.com/exilio1/pos-backend).
+- Valor profesional: experiencia en trabajo colaborativo, integracion entre cliente y servidor, flujo de ventas y pagos.
+- Enfoque de seguridad: validacion de datos, manejo responsable de transacciones y separacion entre frontend y backend.
 
 ### Sistema de Gestion de Citas para Barberia
 
-Aplicacion orientada a la gestion de citas para una barberia. Este proyecto representa una solucion cercana a un escenario real, donde se requiere organizar servicios, horarios y atencion a clientes.
+Proyecto colaborativo desarrollado con 4 companeros. La aplicacion esta orientada a la gestion de citas, horarios, servicios y atencion de clientes para una barberia.
 
-- Tipo de proyecto: aplicacion web.
-- Repositorio: [SistemaGestionCitasBarberia](https://github.com/exilio1/SistemaGestionCitasBarberia).
+Mi rol principal fue tester del sistema.
 
-**Aprendizaje principal:** comprender como una aplicacion puede apoyar procesos cotidianos de un negocio y transformar una necesidad real en una solucion digital.
+- Rol: QA tester.
+- Repositorio: [exilio1/SistemaGestionCitasBarberia](https://github.com/exilio1/SistemaGestionCitasBarberia).
+- Actividades: pruebas funcionales, revision de flujos, validacion de funcionalidades y reporte de errores.
+- Valor profesional: demuestra capacidad para revisar software desde la experiencia del usuario, detectar fallos y apoyar la calidad del producto.
 
-### Snake Game
+### Portafolio de Ciberseguridad
 
-Juego clasico desarrollado con HTML, CSS y JavaScript. El proyecto practica logica de programacion, manejo del DOM, eventos de teclado, puntaje, colisiones y actualizacion dinamica del tablero.
+Mi portafolio de ciberseguridad esta publicado en un repositorio independiente. No se copia desde una carpeta local en este proyecto; se referencia directamente desde GitHub para mantenerlo como fuente principal.
 
-- Carpeta local: [Snake Game](Snake%20Game/).
-- Tipo de proyecto: practica de JavaScript.
+- Repositorio: [josedaniel-git/Cybersecurity-portafoly](https://github.com/josedaniel-git/Cybersecurity-portafoly).
+- Temas: analisis de incidentes, redes, Linux, SQL, Azure, forense digital, SIEM y pruebas de seguridad controladas.
+- Valor profesional: evidencia mi enfoque hacia ciberseguridad y mi capacidad para documentar laboratorios, aprendizajes y procedimientos tecnicos.
 
-**Aprendizaje principal:** aplicar logica paso a paso para controlar estados, movimiento, colisiones y reglas de juego.
+### Proyectos de Fundamentos Frontend
 
-### Chronometer
+Estos proyectos muestran practica con HTML, CSS, JavaScript, eventos, logica de programacion y manipulacion del DOM.
 
-Cronometro interactivo desarrollado con HTML, CSS y JavaScript. Incluye controles de inicio, pausa y reinicio, junto con una interfaz visual circular.
+- [Chronometer](software-development/chronometer/): cronometro interactivo con controles de inicio, pausa y reinicio.
+- [Snake Game](software-development/snake-game/): juego clasico de la serpiente con movimiento, colisiones, puntaje y estados de juego.
 
-- Carpeta local: [Chronometer](Chronometer/).
-- Tipo de proyecto: practica de frontend.
+## Estructura del repositorio
 
-**Aprendizaje principal:** manejar intervalos de tiempo, eventos de usuario y actualizacion visual de una interfaz.
+```text
+.
++-- cybersecurity/
+|   +-- README.md
++-- qa-testing/
+|   +-- README.md
++-- software-development/
+|   +-- chronometer/
+|   +-- snake-game/
++-- .gitignore
++-- README.md
+```
 
-## Portafolio de ciberseguridad
+## Habilidades tecnicas
 
-Tambien cuento con un portafolio enfocado en ciberseguridad, donde documento proyectos relacionados con analisis de incidentes, redes, SIEM, Linux, SQL, Azure, forense digital y pruebas de penetracion controladas.
+- HTML, CSS y JavaScript.
+- Desarrollo frontend.
+- Fundamentos de backend y APIs.
+- Bases de datos relacionales.
+- Git y GitHub.
+- Pruebas funcionales y QA basico.
+- Documentacion tecnica.
+- Trabajo colaborativo en proyectos universitarios.
+- Fundamentos de ciberseguridad aplicada al desarrollo de software.
 
-- Repositorio: [Cybersecurity Portfolio](https://github.com/josedaniel-git/Cybersecurity-portafoly).
+## Formacion
 
-## Objetivo profesional
+**Tecnologia en Desarrollo de Sistemas de Informacion y de Software**  
+Universidad Santiago de Cali
 
-Busco oportunidades de practica, aprendizaje o trabajo junior donde pueda aportar disciplina, capacidad de aprendizaje, fundamentos de desarrollo de software y una vision complementaria de ciberseguridad.
+## Objetivo
 
-Mi objetivo es seguir creciendo como desarrollador de software con bases solidas en sistemas de informacion, buenas practicas y seguridad.
+Conseguir practicas o una oportunidad junior donde pueda aportar mis bases de desarrollo de software, mi experiencia en proyectos colaborativos y mi enfoque creciente en ciberseguridad.

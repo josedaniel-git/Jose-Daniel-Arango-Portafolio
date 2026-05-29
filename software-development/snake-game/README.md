@@ -1,4 +1,4 @@
-# Snake Game
+# Juego de la Serpiente
 
 Juego clasico de Snake desarrollado con HTML, CSS y JavaScript.
 

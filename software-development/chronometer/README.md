@@ -1,4 +1,4 @@
-# Chronometer
+# Cronometro
 
 Cronometro interactivo desarrollado con HTML, CSS y JavaScript.
 
