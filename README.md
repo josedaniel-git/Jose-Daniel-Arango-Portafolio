@@ -1,4 +1,4 @@
-# Jose Daniel Arango | Portfolio
+﻿# Jose Daniel Arango | Portfolio
 
 **Estudiante de Tecnologia en Desarrollo de Sistemas de Informacion y de Software | Web Developer | Cybersecurity Analyst.**
 
@@ -60,6 +60,14 @@ Estos proyectos muestran practica con HTML, CSS, JavaScript, eventos, logica de 
 - [Chronometer](software-development/chronometer/): cronometro interactivo con controles de inicio, pausa y reinicio.
 - [Snake Game](software-development/snake-game/): juego clasico de la serpiente con movimiento, colisiones, puntaje y estados de juego.
 
+### Programacion academica
+
+Ejercicios y mini-proyectos de programacion basica y programacion orientada a objetos realizados durante mi formacion universitaria.
+
+- Carpeta: [Programacion academica](software-development/programacion-academica/).
+- Contenido: C/C++, Java, POO, herencia, arreglos de objetos, calculos y un juego sencillo con Java Swing.
+- Valor profesional: muestra mis bases de logica, estructura de programas y aprendizaje progresivo antes de proyectos mas completos.
+
 ## Estructura del repositorio
 
 ```text
@@ -71,6 +79,7 @@ Estos proyectos muestran practica con HTML, CSS, JavaScript, eventos, logica de 
 +-- software-development/
 |   +-- chronometer/
 |   +-- snake-game/
+|   +-- programacion-academica/
 +-- .gitignore
 +-- README.md
 ```
@@ -78,6 +87,8 @@ Estos proyectos muestran practica con HTML, CSS, JavaScript, eventos, logica de 
 ## Habilidades tecnicas
 
 - HTML, CSS y JavaScript.
+- Java y fundamentos de programacion orientada a objetos.
+- C/C++ basico para logica de programacion.
 - Desarrollo frontend.
 - Fundamentos de backend y APIs.
 - Bases de datos relacionales.
@@ -95,3 +106,5 @@ Universidad Santiago de Cali
 ## Objetivo
 
 Conseguir practicas o una oportunidad junior donde pueda aportar mis bases de desarrollo de software, mi experiencia en proyectos colaborativos y mi enfoque creciente en ciberseguridad.
+
+
